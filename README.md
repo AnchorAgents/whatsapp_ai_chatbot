@@ -33,7 +33,7 @@ Este projeto é um **Chatbot inteligente para WhatsApp** que utiliza a técnica 
 
 1.  **Clone o repositório:**
     ```bash
-    git clone [https://github.com/AnchorAgents/whatsapp-ai-chatbot.git](https://github.com/AnchorAgents/whatsapp-ai-chatbot.git)
+    git clone [https://github.com/kairoscybersec/whatsapp-ai-chatbot.git](https://github.com/kairoscybersec/whatsapp-ai-chatbot.git)
     cd whatsapp-ai-chatbot
     ```
 
